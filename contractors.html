@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Подрядчики медийной рекламы у топ-100 частных компаний России</title>
+<style>
+  :root {
+    --ground: #F6F7F5; --surface: #FFFFFF; --ink: #182420; --muted: #5C6B64;
+    --accent: #14594C; --accent-deep: #0E3D34; --risk: #9C3F2C; --line: #DDE3DF; --soft: #EDF1EE;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --ground: #101613; --surface: #18201C; --ink: #E8EDEA; --muted: #93A29B;
+      --accent: #4FBFA3; --accent-deep: #7ED6BF; --risk: #D57A5F; --line: #2A3630; --soft: #1E2823;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { background: var(--ground); color: var(--ink); font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.55; margin: 0; padding: 0 20px 80px; }
+  .wrap { max-width: 980px; margin: 0 auto; }
+  header { padding: 48px 0 8px; }
+  .kicker { font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); font-weight: 600; margin-bottom: 10px; }
+  h1, h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; text-wrap: balance; margin: 0 0 16px; }
+  h1 { font-size: 34px; line-height: 1.15; }
+  h2 { font-size: 25px; margin-top: 44px; }
+  h3 { font-size: 17px; margin: 24px 0 8px; }
+  p, li { max-width: 78ch; }
+  .lead { color: var(--muted); font-size: 17px; }
+  .byline { color: var(--muted); font-size: 15px; margin-top: 16px; }
+  .tablewrap { overflow-x: auto; margin: 16px 0; border: 1px solid var(--line); border-radius: 6px; }
+  table { border-collapse: collapse; width: 100%; background: var(--surface); font-size: 14px; min-width: 620px; }
+  th, td { border-bottom: 1px solid var(--line); border-right: 1px solid var(--line); padding: 9px 12px; text-align: left; vertical-align: top; }
+  th:last-child, td:last-child { border-right: none; }
+  tr:last-child td { border-bottom: none; }
+  th { background: var(--soft); font-weight: 600; font-size: 13px; }
+  td.name { font-weight: 600; white-space: nowrap; }
+  .callout { border-left: 3px solid var(--accent); background: var(--surface); padding: 14px 18px; margin: 22px 0; max-width: 82ch; }
+  ol.steps { padding-left: 20px; } ol.steps li { margin-bottom: 10px; }
+  .note { font-size: 13px; color: var(--muted); max-width: 82ch; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="kicker">Cerebro · Click Out · август 2026</div>
+  <h1>Подрядчики медийной рекламы у топ-100 частных компаний: кто и как их выбирает</h1>
+  <p class="lead">Я прошёл по действующему списку ста крупнейших негосударственных компаний России и собрал по открытым источникам: какие агентства их обслуживают и через какие механизмы они выбирают подрядчиков — тендеры, закрытые питчи, порталы аккредитации, прямые контракты. Базовый список компаний и сырьё сбора — в папке <a href="https://github.com/OmeNikArch/analysis_click_out_competitor/tree/main/data">data</a>.</p>
+  <p class="lead"><strong><a href="index.html">← Таблица 86 агентств-конкурентов</a> · <a href="tender.html">Тендерная готовность →</a></strong></p>
+  <p class="byline">Никита Омельченко, руководитель направления Click Out, Cerebro</p>
+</header>
+
+<h2>1. Выбирают тендером / питчем</h2>
+<div class="tablewrap">
+<table>
+  <tr><th>Компания</th><th>Подрядчики (что нашлось)</th><th>Детали</th></tr>
+  <tr><td class="name">М.Видео-Эльдорадо</td><td>LMC agency, Retail Rocket Group</td><td>Тендер 2025: 600 млн ₽ на 2 года</td></tr>
+  <tr><td class="name">МегаФон</td><td>Media Instinct</td><td>Тендер на медийную рекламу (AdIndex)</td></tr>
+  <tr><td class="name">АльфаСтрахование</td><td>VBI и другие</td><td>Открытый медиатендер</td></tr>
+  <tr><td class="name">Русагро</td><td>UM (группа АДВ)</td><td>Медиатендер</td></tr>
+  <tr><td class="name">Нестле Россия</td><td>IAM Agency и другие</td><td>Медиатендеры, публикации AdIndex</td></tr>
+  <tr><td class="name">S7 Airlines</td><td>Пул агентств</td><td>Медиатендер на пул (Sostav)</td></tr>
+  <tr><td class="name">Донстрой</td><td>Идальго, Demis Group</td><td>Тендеры на медиа и наружную рекламу</td></tr>
+  <tr><td class="name">НЛМК</td><td>Fenomen × D Innovate Group</td><td>Конкурсная основа</td></tr>
+  <tr><td class="name">Детский мир</td><td>разыгрывается</td><td><strong>Тендер на видеорекламу до 06.2027; требование — опыт с Wildberries/Ozon/Спортмастером</strong></td></tr>
+</table>
+</div>
+
+<h2>2. Работают с пулом агентств напрямую / долгосрочно</h2>
+<div class="tablewrap">
+<table>
+  <tr><th>Компания</th><th>Подрядчики</th><th>Детали</th></tr>
+  <tr><td class="name">X5 Group</td><td>D Innovate Group, Progression</td><td>2025–2026</td></tr>
+  <tr><td class="name">Fix Price</td><td>Hybrid, CLEVER, Media Solutions, Акватория Рекламы</td><td>Пул под задачи</td></tr>
+  <tr><td class="name">СОГАЗ</td><td>Brandstudio, РПК «Пи-Ай-Ви», MainCore</td><td>Прямые контракты</td></tr>
+  <tr><td class="name">ЛУКОЙЛ</td><td>Web Media</td><td>Интернет-маркетинг напрямую</td></tr>
+  <tr><td class="name">СИБУР</td><td>Аура (Газпром-Медиа)</td><td>Плюс наружка в аэропортах</td></tr>
+  <tr><td class="name">Ситилинк</td><td>AdvertRussia, i-Media</td><td>Напрямую</td></tr>
+  <tr><td class="name">Группа ЛСР</td><td>AGM agency, Arena</td><td>Кейсы в открытом доступе</td></tr>
+  <tr><td class="name">Полиметалл</td><td>PPL Agency</td><td>Напрямую</td></tr>
+  <tr><td class="name">ЭФКО</td><td>Полиграф.Медиа</td><td>Напрямую</td></tr>
+  <tr><td class="name">Т Плюс</td><td>Аэроплан (Пенза)</td><td>Региональный подрядчик</td></tr>
+  <tr><td class="name">Яндекс</td><td>ArrowMedia, i-Media</td><td>Точечные закупки</td></tr>
+  <tr><td class="name">Бристоль</td><td>RARS Media</td><td>Партнёр по рекламе</td></tr>
+  <tr><td class="name">ДИКСИ</td><td>локальные подрядчики</td><td>Прямые договоры</td></tr>
+  <tr><td class="name">«Здравсити» (пример рынка)</td><td>RTA</td><td>Долгосрочный контракт медиа+перформанс 2025–2026</td></tr>
+</table>
+</div>
+
+<h2>3. Через собственные порталы закупок и аккредитацию</h2>
+<div class="tablewrap">
+<table>
+  <tr><th>Компания</th><th>Механизм</th></tr>
+  <tr><td class="name">ГК ПИК</td><td><strong>Собственный портал аккредитации агентств, комиссия 15%</strong> — вход открыт, заявку можно подать в любой момент</td></tr>
+  <tr><td class="name">Иркутская нефтяная</td><td>Портал закупок (sinaps.ru)</td></tr>
+  <tr><td class="name">Русэнергосбыт</td><td>Портал закупок (sinaps.ru)</td></tr>
+  <tr><td class="name">Мираторг, ПепсиКо</td><td>Признаки корпоративных закупочных процедур</td></tr>
+</table>
+</div>
+
+<h2>4. Сами продают медийку: собственные retail media платформы</h2>
+<div class="tablewrap">
+<table>
+  <tr><th>Компания</th><th>Платформа</th></tr>
+  <tr><td class="name">Магнит</td><td>Magnit ADS — омниканальная retail media</td></tr>
+  <tr><td class="name">Wildberries</td><td>Self-service рекламный кабинет</td></tr>
+  <tr><td class="name">X5 Group</td><td>Собственное retail media направление</td></tr>
+</table>
+</div>
+<p>Эти трое — не покупатели медийки, а её продавцы: для агентства они площадки-партнёры, а не клиенты.</p>
+
+<h2>5. Без публичного следа — около 65 компаний</h2>
+<p>Сырьевые, металлургические, химические, оптовые и энергосбытовые компании (Сургутнефтегаз, Норникель, ЕВРАЗ, ММК, Северсталь, Металлоинвест, СУЭК, Мечел, дистрибуторы) медийную рекламу массово не покупают и подрядчиков не раскрывают. В таргет медийки их не беру; выборочно интересны HR-бренд и корпоративные кампании.</p>
+
+<h2>6. Как крупные частные рекламодатели ищут агентства</h2>
+<ol class="steps">
+  <li><strong>Двухэтапный тендер (питч).</strong> Этап 1 — письменные предложения по брифу (портфолио, кейсы, команда); этап 2 — очная защита стратегии двумя-тремя финалистами перед комиссией. Оценка совокупная: стратегия + цена + опыт + команда.</li>
+  <li><strong>Закрытые питчи.</strong> Заказчик зовёт 3–5 агентств сам, без публичного объявления. Список приглашённых формируется по известности и рейтингам — рейтинг АКАР работает входным фильтром.</li>
+  <li><strong>Независимые консультанты-арбитры.</strong> MediaAudit.ru и подобные: готовят бриф, проводят отбор и оценку как нейтральная сторона. Знакомиться с ними нужно до тендеров.</li>
+  <li><strong>Корпоративные закупочные порталы.</strong> SAP Ariba и собственные порталы (ПИК, sinaps.ru) — аккредитация открыта в любой момент, вне тендерного цикла.</li>
+  <li><strong>Долгосрочные контракты 1–2 года с ежегодным пересмотром.</strong> Поводы смены подрядчика: конец цикла, невыполнение KPI, реструктуризация. У каждого рекламодателя окно открывается раз в 1–2 года.</li>
+  <li><strong>Типовые требования брифов:</strong> 5+ лет опыта в категории, кейсы с сопоставимыми брендами, рекомендательные письма.</li>
+</ol>
+<p><strong>Где следить за окнами:</strong> Sostav — рубрика «Обзор рекламных тендеров»; AdIndex — кейсы, объёмы и реестры «кто кого обслуживает»; АКАР — ежегодный национальный рейтинг медиаагентств.</p>
+
+<h2>7. Выводы</h2>
+<ol class="steps">
+  <li><strong>Реальный таргет из топ-100 — 25–30 компаний:</strong> ритейл, страхование, девелоперы, авиа, продукты, телеком. Остальные 65+ медийку не покупают — на них продажи не тратим.</li>
+  <li><strong>Опыт с маркетплейсами уже попадает в брифы как требование</strong> — тендер Детского мира прямо требует опыт Wildberries/Ozon. Специализация на медийке и click-out маркетплейсов превращается из ниши в проходной критерий питчей.</li>
+  <li><strong>Три быстрых шага:</strong> аккредитация в портале агентств ГК ПИК; еженедельный мониторинг тендерных рубрик Sostav и AdIndex; знакомство с консультантами-арбитрами (MediaAudit.ru), которые собирают шорт-листы закрытых питчей.</li>
+  <li><strong>Дальний рычаг — рейтинг АКАР:</strong> без него закрытые питчи топ-корпораций невидимы. Путь — рост биллингов и кейсы.</li>
+</ol>
+<div class="callout">Связка с <a href="tender.html">тендерным планом</a>: корпоративные медиатендеры частных компаний устроены мягче закупок по 223-ФЗ — нет ЕИС и жёстких форм, но решаются теми же тремя вещами: пакет кейсов, поимённая команда, сильная концепция.</div>
+
+<p class="note">Метод: по одному поисковому запросу Tavily на компанию плюс 8 запросов по механике рынка; только открытые источники (Sostav, AdIndex, сайты компаний и агентств). «След не найден» означает отсутствие публичной информации, а не отсутствие подрядчика. Сырьё: <a href="https://github.com/OmeNikArch/analysis_click_out_competitor/tree/main/data">data/подрядчики-1…8.md</a>, <a href="https://github.com/OmeNikArch/analysis_click_out_competitor/blob/main/data/механика-выбора-агентств.md">data/механика-выбора-агентств.md</a>.</p>
+</div>
+</body>
+</html>
