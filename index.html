@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Конкуренты: агентства Ozon Performance — сводная таблица</title>
+</head>
+<body>
+<style>
+  :root {
+    --ground: #F6F7F5; --surface: #FFFFFF; --ink: #182420; --muted: #5C6B64;
+    --accent: #14594C; --accent-deep: #0E3D34; --risk: #9C3F2C; --line: #DDE3DF; --soft: #EDF1EE;
+    --warn-bg: #F6EDE7; --ok-bg: #E7F0EC;
+  }
+  :root:not([data-theme="light"]) {
+    @media (prefers-color-scheme: dark) {
+      --ground: #101613; --surface: #18201C; --ink: #E8EDEA; --muted: #93A29B;
+      --accent: #4FBFA3; --accent-deep: #7ED6BF; --risk: #D57A5F; --line: #2A3630; --soft: #1E2823;
+      --warn-bg: #2A211C; --ok-bg: #1C2B25;
+    }
+  }
+  :root[data-theme="dark"] {
+    --ground: #101613; --surface: #18201C; --ink: #E8EDEA; --muted: #93A29B;
+    --accent: #4FBFA3; --accent-deep: #7ED6BF; --risk: #D57A5F; --line: #2A3630; --soft: #1E2823;
+    --warn-bg: #2A211C; --ok-bg: #1C2B25;
+  }
+  * { box-sizing: border-box; }
+  body { background: var(--ground); color: var(--ink); font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.5; margin: 0; padding: 0 20px 80px; }
+  .wrap { max-width: 1180px; margin: 0 auto; }
+  header { padding: 48px 0 8px; }
+  .kicker { font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); font-weight: 600; margin-bottom: 10px; }
+  h1, h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; text-wrap: balance; margin: 0 0 14px; }
+  h1 { font-size: 36px; line-height: 1.15; }
+  h2 { font-size: 24px; margin-top: 44px; }
+  p { max-width: 76ch; }
+  .lead { color: var(--muted); font-size: 17px; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin: 22px 0; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 16px 18px; }
+  .num { font-family: Georgia, serif; font-size: 30px; color: var(--accent-deep); font-variant-numeric: tabular-nums; display: block; margin-bottom: 4px; }
+  .card p { font-size: 13.5px; color: var(--muted); margin: 0; }
+  .tablewrap { overflow-x: auto; margin: 16px 0 8px; border: 1px solid var(--line); border-radius: 6px; }
+  table { border-collapse: collapse; width: 100%; background: var(--surface); font-size: 13.5px; min-width: 1050px; }
+  th, td { border-bottom: 1px solid var(--line); border-right: 1px solid var(--line); padding: 9px 11px; text-align: left; vertical-align: top; }
+  th:last-child, td:last-child { border-right: none; }
+  tr:last-child td { border-bottom: none; }
+  th { background: var(--soft); font-weight: 600; font-size: 12.5px; position: sticky; top: 0; }
+  td.name { font-weight: 600; white-space: nowrap; }
+  td.site { color: var(--muted); font-size: 12.5px; white-space: nowrap; }
+  .pill { display: inline-block; font-size: 11.5px; font-weight: 600; border-radius: 20px; padding: 2px 9px; white-space: nowrap; }
+  .pill.yes { background: var(--ok-bg); color: var(--accent); }
+  .pill.no { background: var(--soft); color: var(--muted); }
+  .pill.risk { background: var(--warn-bg); color: var(--risk); }
+  .callout { border-left: 3px solid var(--accent); background: var(--surface); padding: 14px 18px; margin: 20px 0; max-width: 82ch; }
+  .note { font-size: 13px; color: var(--muted); max-width: 82ch; }
+</style>
+
+<div class="wrap">
+<header>
+  <div class="kicker">Cerebro · Click Out · август 2026</div>
+  <h1>Агентства Ozon Performance: кто из 86 конкурентов делает медийку и click-out</h1>
+  <p class="lead">Я собрал этот анализ по списку агентств из кабинета Ozon Performance: по каждому — сайт, профиль, работа с маркетплейсами, медийные предложения, клиенты, кейсы и тендерная активность. Все данные — из открытых источников; сырьё сбора лежит в папке <a href="https://github.com/OmeNikArch/analysis_click_out_competitor/tree/main/data">data</a> этого репозитория.</p>
+  <p class="lead"><strong><a href="tender.html">→ Вторая часть: тендерная готовность — что нужно, чтобы участвовать и выигрывать</a></strong></p>
+  <p class="byline" style="color:var(--muted)">Никита Омельченко, руководитель направления Click Out, Cerebro</p>
+</header>
+
+<div class="cards">
+  <div class="card"><span class="num">86</span><p>агентств-конкурентов в списке Ozon Performance (87-е — мы)</p></div>
+  <div class="card"><span class="num">19</span><p>заявляют медийку или click-out на маркетплейсах</p></div>
+  <div class="card"><span class="num">14</span><p>показывают публичные кейсы медийной рекламы на маркетплейсах</p></div>
+  <div class="card"><span class="num">~30</span><p>вообще не про маркетплейсы: другая ниша, платформы или только тёзки в выдаче</p></div>
+</div>
+
+<div class="callout"><strong>Главный вывод для Click Out.</strong> Почти все найденные медийные кейсы на маркетплейсах — товарные бренды (Metro, Avon, ELIS, Samsung/Kärcher у Brandformance). В нише услуг след оставили единицы: Zemedia (ковка, локальные производители), Twiga и Media108 (квартиры Кортрос через Ozon), IVK Media (недвижимость, EdTech, B2B). Наша ниша — click-out услуг — уже не пустая, но пока без явного лидера. Окно открыто.</div>
+
+<h2>Группа 1 — прямые конкуренты: медийка и click-out на маркетплейсах</h2>
+<div class="tablewrap">
+<table>
+  <tr><th>Агентство</th><th>Сайт</th><th>Профиль</th><th>Маркетплейсы / Click Out</th><th>Медийные предложения</th><th>Основные клиенты</th><th>Кейсы медийки на МП</th></tr>
+  <tr><td class="name">Brandformance</td><td class="site">brandformance.ltd</td><td>E-commerce агентство, 40+ человек, 7 лет, под управлением 38 млрд ₽ оборотов</td><td>Ozon, WB, Яндекс Маркет; 13 форматов поддержки; DRR перформанса ~10%</td><td>Медиапланы, brand lift, брендированные зоны на маркетплейсах</td><td>Samsung, LG, Kärcher, DeLonghi, Braun, Refa</td><td><span class="pill yes">Да</span> мебельный бренд (NDA, CR lift), горнолыжная одежда</td></tr>
+  <tr><td class="name">Adcost</td><td class="site">adcost.ru</td><td>Агентство рекламы на маркетплейсах</td><td>Click-out на WB, Ozon, Яндекс Маркете</td><td>Программатик, видео, баннеры, CRM-таргетинг</td><td>не найдено</td><td><span class="pill yes">Да</span> мебель 12 млн ₽, одежда ×3,3, реклама ×20</td></tr>
+  <tr><td class="name">E-Promo</td><td class="site">e-promo.ru</td><td>Агентство performance-рекламы (E-Promo Group)</td><td>Кампании на Ozon: CPO, CPC, CPM</td><td>Баннеры и видеобаннеры на главной Ozon и в приложении, охват</td><td>Metro (СТМ)</td><td><span class="pill yes">Да</span> Metro: продажи СТМ на Ozon ×5</td></tr>
+  <tr><td class="name">Realweb</td><td class="site">realweb.ru</td><td>Крупное digital-агентство с 1998 г., ~800 человек, выручка ~15 млрд ₽</td><td>Click-out кампании на Ozon</td><td>Медийная реклама Ozon с оптимизацией под конверсии</td><td>фестиваль современного искусства (кейс)</td><td><span class="pill yes">Да</span> конверсии ×8 к плану (adpass)</td></tr>
+  <tr><td class="name">Kokoc Group</td><td class="site">kokoc.com</td><td>Группа full-stack digital (Kokoc Performance)</td><td>Тесты медийной рекламы на Ozon</td><td>Медийка Ozon: охват, брендовые запросы, click-out</td><td>АртФлора, Avon</td><td><span class="pill yes">Да</span> АртФлора (Sostav), косметические бренды</td></tr>
+  <tr><td class="name">Commeta (MediaInstinct)</td><td class="site">commeta.team</td><td>E-commerce агентство группы Media Instinct, 70+ клиентов, 100+ млн показов/мес</td><td>Сертифицирован Ozon; WB, Яндекс Маркет, Самокат</td><td>Медийные кампании, баннеры, промо</td><td>ВТБ и другие — от стартапов до лидеров</td><td><span class="pill yes">Да</span> ВТБ + Ozon (AdIndex 2024)</td></tr>
+  <tr><td class="name">Kit Soler</td><td class="site">kitsoler.ru</td><td>Performance- и brandformance-агентство, топ-5 AdIndex</td><td>Ozon и WB</td><td>Медийный слой в связке с перформансом</td><td>ELIS (одежда)</td><td><span class="pill yes">Да</span> ELIS: заказы ×35 за 4 месяца</td></tr>
+  <tr><td class="name">Zemedia</td><td class="site">ze.media</td><td>IT-компания оптимизации маркетинговых расходов</td><td>Медийная реклама на Ozon</td><td>Охват и узнаваемость на Ozon, работа с транзакционными данными</td><td>производители ковки/ворот, рыбные консервы</td><td><span class="pill yes">Да</span> два кейса нестандартных ниш на Ozon</td></tr>
+  <tr><td class="name">Twiga</td><td class="site">twiga.ru</td><td>Полносервисное агентство: креатив, медиа, PR</td><td>Медийные кампании на Ozon для нестандартных категорий</td><td>Аудиторные стратегии, аффинити-таргетинг, видео</td><td>Кортрос (девелопер)</td><td><span class="pill yes">Да</span> продажа квартир через Ozon</td></tr>
+  <tr><td class="name">Media108</td><td class="site">media108.ru</td><td>Performance-агентство, 12 лет: недвижимость, банки, авто</td><td>Услуга «реклама на маркетплейсах»; Кортрос — первый застройщик на Ozon</td><td>Медийные и перформанс-кампании</td><td>Кортрос и B2B-сегмент</td><td><span class="pill yes">Да</span> Кортрос на Ozon</td></tr>
+  <tr><td class="name">Reaspect</td><td class="site">reaspekt.ru</td><td>Digital/performance-агентство</td><td>Click-out на Ozon, WB, Яндекс Маркете с переводом на сайт клиента; охват 80 млн покупателей</td><td>Медийные кампании: баннеры, видео, таргетинг по истории покупок</td><td>не найдено</td><td><span class="pill no">Не найдено</span></td></tr>
+  <tr><td class="name">Deltaclick</td><td class="site">deltaclick.ru</td><td>Digital-агентство (Екатеринбург) с фокусом retail media</td><td>Продвижение на МП + внешний трафик (Директ, таргет)</td><td>Retail media, баннеры, click-out кампании</td><td>не найдено</td><td><span class="pill yes">Да</span> кейсы retail media (без деталей)</td></tr>
+  <tr><td class="name">IVK Media</td><td class="site">i-media.ru/marketplaces</td><td>Агентство рекламы на маркетплейсах (IVK Media Solutions)</td><td>Ozon, WB, Яндекс Маркет; click-out, омниканальные стратегии</td><td>Баннеры, brandformance, усиление брендов</td><td>недвижимость, EdTech, B2B, банки</td><td><span class="pill yes">Да</span> кейсы с брендами (без цифр в открытом доступе)</td></tr>
+  <tr><td class="name">РОССТ</td><td class="site">рейтинги Sostav</td><td>Агентство сопровождения и продвижения на МП, 50+ магазинов</td><td>Ведение кабинетов WB/Ozon, рекламные кампании</td><td>Баннеры и медийный click-out на МП</td><td>50+ магазинов</td><td><span class="pill yes">Да</span> в рейтинге Sostav (без деталей)</td></tr>
+  <tr><td class="name">AMDG</td><td class="site">Artox Media Digital Group</td><td>Digital-группа: поиск, контекст, программатик</td><td>Ozon Display, медиапланирование под Ozon</td><td>Медийка и программатик</td><td>не публикуются</td><td><span class="pill no">Упоминаются, не публичны</span></td></tr>
+  <tr><td class="name">Adlabs</td><td class="site">vk.com/adlabs</td><td>Performance-агентство</td><td>Ozon через VK Ads, программатик</td><td>Контекст, таргетинг, CRM-связки</td><td>не найдено</td><td><span class="pill yes">Да</span> косметика на Ozon</td></tr>
+  <tr><td class="name">Easycommerce (OKKAM)</td><td class="site">okkam.group</td><td>E-commerce подразделение медиагруппы ОККАМ</td><td>Ozon; B2B-таргетинг — баннеры в кабинетах селлеров</td><td>Медиастратегия, нестандартные размещения</td><td>«Мой экспорт» (Госуслуги)</td><td><span class="pill yes">Да</span> «Мой экспорт»: баннеры в кабинетах продавцов Ozon</td></tr>
+  <tr><td class="name">MDP</td><td class="site">mediadirectiongroup.ru</td><td>Программатик-агентство Media Direction Group</td><td>Комплексное продвижение на Ozon</td><td>Программатик-закупка, управление медийными кампаниями</td><td>не найдено</td><td><span class="pill no">Не найдено</span></td></tr>
+  <tr><td class="name">Flocktory</td><td class="site">не найден</td><td>Упоминается в обучающих материалах по медийке Ozon</td><td>Click-in и click-out реклама на Ozon</td><td>Медийная реклама Ozon</td><td>не найдено</td><td><span class="pill no">Не найдено</span></td></tr>
+  <tr><td class="name">Стрим</td><td class="site">strim.ru</td><td>Агентство полного цикла по маркетплейсам</td><td>Запуск «под ключ»: упаковка, аналитика, реклама</td><td>Баннеры и click-out кампании на МП</td><td>не найдено</td><td><span class="pill no">Общие упоминания</span></td></tr>
+</table>
+</div>
+
+<h2>Группа 2 — работают с маркетплейсами (перформанс селлеров, карточки), медийного следа нет</h2>
+<div class="tablewrap">
+<table>
+  <tr><th>Агентство</th><th>Сайт</th><th>Профиль</th><th>Маркетплейсы / Click Out</th><th>Медийные предложения</th><th>Основные клиенты</th><th>Кейсы медийки на МП</th></tr>
+  <tr><td class="name">MGCom</td><td class="site">mgcom.ru</td><td>Digital-агентство полного цикла, «Агентство года» AdIndex 2022–2023</td><td>Кейсы с Ozon fresh, лидер e-commerce перформанса</td><td>не детализированы</td><td>e-commerce и performance-бренды</td><td><span class="pill no">Кейс Ozon fresh без деталей медийки</span></td></tr>
+  <tr><td class="name">IConText</td><td class="site">icontext.ru</td><td>Digital-агентство полного цикла, топ-рейтинги</td><td>Аудит, кабинеты, карточки, стратегия на МП</td><td>не найдено</td><td>крупный бизнес</td><td><span class="pill no">Не найдено</span></td></tr>
+  <tr><td class="name">Igronik</td><td class="site">igronik.ru</td><td>Агентство медиа и интернет-маркетинга</td><td>В топе агентств по маркетплейсам (Рейтинг Рунета)</td><td>общий медиасервис</td><td>не найдено</td><td><span class="pill no">Не найдено</span></td></tr>
+  <tr><td class="name">iProspect</td><td class="site">через medianation.ru</td><td>Агентство продвижения товаров на МП</td><td>Карточки, цены, остатки, инфографика на Ozon</td><td>не найдено</td><td>селлеры Ozon</td><td><span class="pill no">Не найдено</span></td></tr>
+  <tr><td class="name">Goldfish</td><td class="site">не найден</td><td>Консалтинг по кабинетам маркетплейсов</td><td>Сопровождение кабинетов Ozon, бюджеты</td><td>не найдено</td><td>селлеры Ozon</td><td><span class="pill no">Только гайды</span></td></tr>
+  <tr><td class="name">Tandem Group</td><td class="site">tandemdigital.ru</td><td>Performance-агентство с 1994 г., партнёр Яндекса</td><td>Запуск и продвижение на Ozon/WB, карточки</td><td>медийное продвижение в составе комплекса</td><td>300+ активных клиентов</td><td><span class="pill no">Не найдено</span></td></tr>
+  <tr><td class="name">A2 Group</td><td class="site">a2group.ru</td><td>Группа компаний по работе с МП</td><td>Запуск «под ключ» на маркетплейсах</td><td>заявлены медийка и click-out, кейсов нет</td><td>не найдено</td><td><span class="pill no">Не найдено</span></td></tr>
+  <tr><td class="name">Альфа Диджитал</td><td class="site">alfa-digital.pro</td><td>Отраслевое решение Альфа-Банка для селлеров</td><td>Управление продажами на WB, Ozon, Авито</td><td>программатик, OLV, таргет</td><td>не найдено</td><td><span class="pill no">Не найдено</span></td></tr>
+  <tr><td class="name">Мир рекламы</td><td class="site">не найден</td><td>«Мир рекламы Digital», 22-е место рейтинга агентств МП</td><td>В каталогах агентств по маркетплейсам</td><td>не найдено</td><td>не найдено</td><td><span class="pill no">Не найдено</span></td></tr>
+  <tr><td class="name">Easy commerce</td><td class="site">—</td><td>В списке отдельно от Easycommerce (OKKAM); самостоятельного следа не найдено — вероятно, дубль</td><td>—</td><td>—</td><td>—</td><td><span class="pill no">Не найдено</span></td></tr>
+  <tr><td class="name">Lego Car</td><td class="site">профиль CMS Magazine</td><td>Digital-агентство, 378 клиентов</td><td>«Работа с маркетплейсами» в списке услуг</td><td>не найдено</td><td>не найдено</td><td><span class="pill no">Не найдено</span></td></tr>
+  <tr><td class="name">Media Active</td><td class="site">media-active.ru</td><td>Агентство интернет-рекламы: сайты, SEO</td><td>Упоминается в контексте МП без деталей</td><td>не найдено</td><td>не найдено</td><td><span class="pill no">Не найдено</span></td></tr>
+</table>
+</div>
+
+<h2>Группа 3 — крупные сетевые и медийные группы: тендерная лига</h2>
+<div class="tablewrap">
+<table>
+  <tr><th>Агентство</th><th>Сайт</th><th>Профиль</th><th>Маркетплейсы / Click Out</th><th>Медийные предложения</th><th>Основные клиенты</th><th>Кейсы медийки на МП</th></tr>
+  <tr><td class="name">Родная Речь</td><td class="site">rore.group</td><td>Крупная медиагруппа (RoRe), топ-6 креативных агентств Sostav</td><td>Эксперт по retail media: аналитика и стратегия по WB/Ozon</td><td>Медиапланирование и закупка; прогнозируют рост retail media 50–60%/год</td><td>крупные бренды, X5</td><td><span class="pill yes">Да</span> собственный бренд «Родная» на Ozon (2023)</td></tr>
+  <tr><td class="name">Starlink</td><td class="site">профиль AdIndex</td><td>Полносервисное медиаагентство (Publicis Media Russia), топ-10 АКАР</td><td>не специализация</td><td>Полный медиасервис: охват, узнаваемость</td><td>не найдено</td><td><span class="pill no">Не найдено</span></td></tr>
+  <tr><td class="name">Era (Group4media)</td><td class="site">group4media.ru</td><td>Агентство холдинга Group4Media, сервис «Лаборатория продаж»</td><td>не найдено</td><td>360-маркетинг</td><td>не найдено</td><td><span class="pill no">Не найдено</span></td></tr>
+  <tr><td class="name">СберМаркетинг</td><td class="site">sbermarketing.ru</td><td>Маркетинговый партнёр Сбера</td><td>не найдено</td><td>Brandformance, AI-аватары, XR</td><td>экосистема Сбера</td><td><span class="pill no">Не найдено</span></td></tr>
+  <tr><td class="name">ИНО Медиа</td><td class="site">INO Group</td><td>Независимая группа агентств (СПб), топ-10 по бюджетам</td><td>не найдено</td><td>Media planning &amp; buying, digital, инфлюенс</td><td>не найдено</td><td><span class="pill no">Не найдено</span></td></tr>
+  <tr><td class="name">Media Impact</td><td class="site">mediaimpact.ru</td><td>Коммуникационное агентство, рейтинги Sostav/AdIndex</td><td>не найдено</td><td>Медийная, контекст, SMM, PR</td><td>не найдено</td><td><span class="pill no">Не найдено</span></td></tr>
+  <tr><td class="name">Восход Медиа</td><td class="site">voskhod.media</td><td>Креативное агентство: концепции для онлайна и ТВ</td><td>не найдено</td><td>Работа с медиаплатформами</td><td>hh.ru, Брусника, Банк Точка</td><td><span class="pill no">Не найдено</span></td></tr>
+  <tr><td class="name">iCom</td><td class="site">icomagencies.com</td><td>Глобальная сеть 70+ агентств</td><td>не найдено по РФ</td><td>Social commerce, digital</td><td>глобальные бренды</td><td><span class="pill no">Не найдено</span></td></tr>
+  <tr><td class="name">PPL Agency</td><td class="site">media-ppl.ru</td><td>Медиаагентство: баинг и стратегия</td><td>не найдено</td><td>Медиапланирование и закупки</td><td>не найдено</td><td><span class="pill no">Не найдено</span></td></tr>
+  <tr><td class="name">Skytecmedia</td><td class="site">skytecmedia.ru</td><td>Медийное агентство полного цикла с 2017 г.</td><td>не найдено</td><td>Медиапланирование, digital-медиасервис</td><td>не найдено</td><td><span class="pill no">Не найдено</span></td></tr>
+  <tr><td class="name">Nectarin</td><td class="site">nectarin.ru</td><td>Агентство полного цикла</td><td>не найдено</td><td>RTB, программатик, таргет, мобильная</td><td>не найдено</td><td><span class="pill no">Не найдено</span></td></tr>
+  <tr><td class="name">Socialist</td><td class="site">не установлен</td><td>Креативное агентство с 2010 г., топ-рейтинги</td><td>e-commerce услуги без подтверждённой специализации МП</td><td>Креативные кампании</td><td>крупные бренды</td><td><span class="pill no">Не найдено</span></td></tr>
+  <tr><td class="name">Omnimix</td><td class="site">omnimix.agency</td><td>Агентство полного цикла: контент и партнёрства</td><td>не найдено</td><td>HTML5-баннеры, креативы</td><td>авто, FMCG, финансы, ритейл</td><td><span class="pill no">Кейс Gardenica — вне МП</span></td></tr>
+  <tr><td class="name">Procontext</td><td class="site">procontext.ru</td><td>Performance-агентство с 2006 г.</td><td>не найдено по МП</td><td>фокус на перформансе</td><td>Спортмастер, Аэрофлот, РОЛЬФ, ВсеИнструменты, Столото</td><td><span class="pill no">Не найдено</span></td></tr>
+</table>
+</div>
+
+<h2>Группа 4 — другая ниша, платформы и сервисы: не соперники в медийке на МП</h2>
+<div class="tablewrap">
+<table>
+  <tr><th>Агентство</th><th>Сайт</th><th>Профиль / ниша</th><th>Почему не конкурент в медийке на МП</th></tr>
+  <tr><td class="name">Click.ru</td><td class="site">click.ru</td><td>Платформа управления рекламой, 407 тыс. аккаунтов</td><td>Сервис, не агентство; интеграция с Ozon Media без агентских услуг</td></tr>
+  <tr><td class="name">Centra</td><td class="site">centra.ai</td><td>B2B-платформа: 500+ рекламных инструментов</td><td>Платформа-агрегатор, не агентство</td></tr>
+  <tr><td class="name">GetUNIQ</td><td class="site">платформа GetUNIQ</td><td>Платформа управления рекламой, 15+ каналов</td><td>Сервис пополнения/управления, не агентские услуги</td></tr>
+  <tr><td class="name">NT Technology</td><td class="site">LinkedIn (Вильнюс)</td><td>DSP-платформа программатика</td><td>Технологическая платформа, не агентство РФ</td></tr>
+  <tr><td class="name">AdvCake</td><td class="site">adv-cake.ru</td><td>Партнёрский (CPA) маркетинг</td><td>Аффилиатная платформа</td></tr>
+  <tr><td class="name">Clickise</td><td class="site">clickise.org</td><td>Telegram Ads (Казань)</td><td>Только Telegram</td></tr>
+  <tr><td class="name">Magnetto</td><td class="site">magnetto.pro</td><td>Telegram Ads, инфлюенс</td><td>Только Telegram; МП — лишь как тема кампаний</td></tr>
+  <tr><td class="name">Синергиум</td><td class="site">sinergium.ru</td><td>Медицинский маркетинг, 150+ клиник</td><td>Только клиники, МП не ведёт</td></tr>
+  <tr><td class="name">Практика Медиа</td><td class="site">pr-practice.ru</td><td>Юридический маркетинг и репутация</td><td>Другая ниша</td></tr>
+  <tr><td class="name">Зум Пункт</td><td class="site">zumpunkt.ru</td><td>Поисковый и репутационный маркетинг (СПб)</td><td>Другая специализация</td></tr>
+  <tr><td class="name">Diversity</td><td class="site">thediversity.ru</td><td>BTL, промо, ивенты</td><td>Офлайн-промо</td></tr>
+  <tr><td class="name">Iconicolor</td><td class="site">iconicolor.ru</td><td>POS-материалы, мерч, оформление точек</td><td>Производство, не медийка</td></tr>
+  <tr><td class="name">CROP Media</td><td class="site">cropmedia.ru</td><td>Продакшн 360°: фото, видео</td><td>Креатив-продакшн</td></tr>
+  <tr><td class="name">ConvertMe</td><td class="site">convertme.ru</td><td>Digital-агентство (Краснодар), 150+ клиентов (Магнит, AVA Group)</td><td>Контекст/SEO/SMM, без МП-следа</td></tr>
+  <tr><td class="name">Digital info</td><td class="site">digital-info.agency</td><td>Агентство интернет-рекламы (Краснодар); клиенты МегаФон, hh, Леруа</td><td>Без МП-следа</td></tr>
+  <tr><td class="name">Molinos</td><td class="site">molinos.ru</td><td>Digital-агентство (СПб)</td><td>Без МП-следа</td></tr>
+  <tr><td class="name">Zen Mobile</td><td class="site">zenmobile.ru</td><td>Мобильная реклама, ASO</td><td>Мобильный фокус</td></tr>
+  <tr><td class="name">АйТиБи</td><td class="site">itb-digital.ru</td><td>Контекстная реклама, performance</td><td>Без МП-следа</td></tr>
+  <tr><td class="name">E-CAR</td><td class="site">rekcar.ru</td><td>Реклама на автомобилях</td><td>Другой канал</td></tr>
+  <tr><td class="name">Be Brand</td><td class="site">bebrand.ru</td><td>Брендинг и коммуникации</td><td>Брендинг, не медиазакупка</td></tr>
+  <tr><td class="name">4 пикселя</td><td class="site">4px.ru</td><td>Маркетинговое агентство полного цикла (Москва)</td><td>Без МП-следа</td></tr>
+  <tr><td class="name">AMG</td><td class="site">marketing-amg.com</td><td>Маркетинговые исследования и реклама</td><td>Без МП-следа</td></tr>
+  <tr><td class="name">Сумма технологий</td><td class="site">sumteh.ru</td><td>Digital полного цикла (Екатеринбург), партнёр ЛСР</td><td>Без МП-следа</td></tr>
+  <tr><td class="name">Bar Agency</td><td class="site">agencybar.ru</td><td>Digital полного цикла, SMM</td><td>Без МП-следа</td></tr>
+  <tr><td class="name">ACG City</td><td class="site">acgmedia.ru</td><td>ATL/BTL и digital полного цикла</td><td>Без МП-следа</td></tr>
+  <tr><td class="name">AdAurum</td><td class="site">main.adaurum.ru</td><td>Реклама недвижимости</td><td>Отраслевое, без МП</td></tr>
+  <tr><td class="name">Artsoft Digital</td><td class="site">artsofte.digital</td><td>Digital для недвижимости (Директ, ВК, Авито)</td><td>Отраслевое, без МП</td></tr>
+  <tr><td class="name">Advertalyze</td><td class="site">advertalyze.ru</td><td>SMM, контент, ролики</td><td>Соцсети, без МП</td></tr>
+  <tr><td class="name">Додо Пицца</td><td class="site">—</td><td>Инхаус-команда сети (в списке кабинета как рекламодатель-агент)</td><td>Бренд, не агентство</td></tr>
+</table>
+</div>
+
+<h2>Группа 5 — данных нет или в выдаче только тёзки</h2>
+<div class="tablewrap">
+<table>
+  <tr><th>Агентство</th><th>Что нашлось</th></tr>
+  <tr><td class="name">A-Global</td><td>Данных не найдено</td></tr>
+  <tr><td class="name">Adv-ent</td><td>Найден только американский тёзка (advent-agency.com) — данных по РФ-агентству нет</td></tr>
+  <tr><td class="name">Mammont</td><td>mammont.ru — строительство спортивных сооружений; рекламное агентство с этим именем не найдено</td></tr>
+  <tr><td class="name">MP2P Media</td><td>Найдены только иностранные тёзки (Австралия, США)</td></tr>
+  <tr><td class="name">NMI</td><td>Найден только американский тёзка — данных по РФ-агентству нет</td></tr>
+  <tr><td class="name">SA Media</td><td>Международный холдинг (Toronto/Dubai) с представительством в РФ; специализации на МП не найдено</td></tr>
+  <tr><td class="name">View Agency</td><td>Найден только американский тёзка (Филадельфия)</td></tr>
+  <tr><td class="name">Media Pulse</td><td>Минимальный след: адрес в Москве (Zoon); сайт-тёзка из ОАЭ нерелевантен</td></tr>
+  <tr><td class="name">ГУД МЕДИА</td><td>Надёжного источника не найдено</td></tr>
+  <tr><td class="name">Ивенто</td><td>В выдаче только event-агентства; профиль не подтверждён</td></tr>
+  <tr><td class="name">МЕДИАХАУЗ</td><td>Найден только белорусский тёзка (media-house.by)</td></tr>
+</table>
+</div>
+
+<h2>Тендеры и госзакупки: где у конкурентов большие контракты</h2>
+<p class="lead">Сбор с Rusprofile (браузером, под аккаунтом) + перекрёстная проверка по открытым реестрам, 11.08.2026. 15 приоритетных конкурентов: юрлицо, выручка, участие в закупках как поставщик.</p>
+<div class="tablewrap">
+<table>
+  <tr><th>Агентство</th><th>Юрлицо / ИНН</th><th>Выручка (последний год)</th><th>Участвовал в закупках (объём лотов)</th><th>Контракты на своё юрлицо</th><th>Чьи это были тендеры (объём лотов с его участием)</th><th>Примечание</th></tr>
+  <tr><td class="name">MGCom</td><td>ООО «Эмджиком» · 7725560073</td><td class="n">24 млрд ₽</td><td>8 закупок на ~6 млрд ₽</td><td class="n">2 на 19 млн ₽</td><td>Банк ВТБ (5,6 млрд ₽), Аэрофлот (148 млн ₽), ВТБ 24 (128 млн ₽), ВТБ Форекс, ВТБ Лизинг</td><td>Крупнейший конкурент по выручке; лоты на 5,9 млрд подписаны на других исполнителей — перепроверено вручную 11.08</td></tr>
+  <tr><td class="name">Риалвеб</td><td>ООО «ИА Риалвеб» · 7813323882</td><td class="n">6,7 млрд ₽</td><td>Закупки на 1,9 млрд ₽: лоты на 1,3 млрд выиграны, на 638 млн — нет</td><td class="n">15 на 39 млн ₽</td><td>Банк ВТБ (1,26 млрд ₽), ВТБ 24 (381 млн ₽), НКО «Юмани» (112 млн ₽)</td><td>Категории: медиа и реклама (441 млн ₽), связь и ИТ — перепроверено вручную 11.08</td></tr>
+  <tr><td class="name">Media Instinct</td><td>АО «Медиа Инстинкт» · 7714760793</td><td class="n">5,8 млрд ₽ (+20%)</td><td>10 закупок на 431 млн ₽</td><td class="n">8 на 333 млн ₽</td><td>Ростелеком (по группе — до 2,38 млрд ₽), БМ-Банк, Роснефть</td><td>Единственный крупный, у кого контракты подписаны на само юрлицо — перепроверено 11.08</td></tr>
+  <tr><td class="name">E-Promo</td><td>ООО «Е-Промо» · 5260246781</td><td class="n">2,6 млрд ₽ (−7%)</td><td>6 закупок на 5,5 млн ₽</td><td class="n">5 на 3,2 млн ₽</td><td>Аэрофлот, Рткомм.Ру, НКО «Юмани»</td><td>Тендеры — второстепенный канал</td></tr>
+  <tr><td class="name">Media108</td><td>ООО «Медиа 108» · 7728845285</td><td class="n">2,5 млрд ₽ (+7%)</td><td>7 закупок</td><td class="n">6 на 4,3 млн ₽</td><td>Мосреалстрой, СЗ «Центр-Инвест», Дирекция гаражного строительства</td><td>Тендеры у застройщиков — их ниша</td></tr>
+  <tr><td class="name">IConText</td><td>ООО «Ай Контекст» · 7704626742</td><td class="n">405 млн ₽ (−41%)</td><td>Закупки на 6,2 млрд ₽: лоты на 5,6 млрд выиграны, на 563 млн — нет</td><td class="n">6 на 19 млн ₽</td><td>Группа ВТБ (Банк ВТБ, БМ-Банк, ВТБ 24)</td><td>Живёт на тендерах ВТБ при падающей выручке — перепроверено вручную 11.08</td></tr>
+  <tr><td class="name">Kokoc Group</td><td>ООО «Кокос Групп» · 7725313557</td><td class="n">354 млн ₽ (+31%), убыток −102 млн ₽</td><td>1 закупка</td><td class="n">1 на 1,7 млн ₽</td><td>СК «Сбербанк Страхование»</td><td>Тендеры почти не канал</td></tr>
+  <tr><td class="name">Artics (Артикс ИС)</td><td>ООО «Артикс ИС» · 7723828649</td><td class="n">не снята</td><td>Закупки на 5,6 млрд ₽</td><td class="n">на 13 млн ₽</td><td>Банк ВТБ (рамка 5,35 млрд ₽)</td><td>Третий со-победитель рамки ВТБ; выявлен через реестр, в списке Ozon Performance его нет</td></tr>
+  <tr><td class="name">i-Media (И-Медиа)</td><td>ООО «И-Медиа» · 7704506981</td><td class="n">не снята</td><td>Закупки на 173 млн ₽</td><td class="n">на 162 млн ₽</td><td>участник рамки ВТБ</td><td>Редкий случай: суммы участия и контрактов сходятся — реально исполненные тендерные деньги. Делает click-out на Ozon/WB/Я.Маркете</td></tr>
+  <tr><td class="name">Nectarin (УК «Нектарин»)</td><td>ООО УК «Нектарин» · 7710703730</td><td class="n">не снята</td><td>Закупки на 293 млн ₽</td><td class="n">на 261 млн ₽</td><td>участник рамки ВТБ</td><td>Юрлицо агентства Nectarin из группы 3; тендерные контракты реально исполняются</td></tr>
+  <tr><td class="name">Родная Речь</td><td>ООО «Родная Речь» · 9715383982</td><td class="n">143 млн ₽ (+15%)</td><td>отсутствуют</td><td class="n">—</td><td>—</td><td>Вероятно, не головное юрлицо группы RoRe</td></tr>
+  <tr><td class="name">Реаспект</td><td>ООО «Реаспект» · 1661018256</td><td class="n">128 млн ₽ (+26%)</td><td>отсутствуют</td><td class="n">—</td><td>—</td><td>Казань, с 2007 г.</td></tr>
+  <tr><td class="name">Brandformance</td><td>ООО «БФ» · 7810984370</td><td class="n">36 млн ₽ (+70%)</td><td>отсутствуют</td><td class="n">—</td><td>—</td><td>Юрлицо 2023 г.: заявленные 38 млрд ₽ — обороты клиентов, не выручка</td></tr>
+  <tr><td class="name">РОССТ</td><td>ООО «Росст» · 9718216041</td><td class="n">отчётности нет (рег. 2023)</td><td>отсутствуют</td><td class="n">—</td><td>—</td><td></td></tr>
+  <tr><td class="name">Adcost</td><td>ИП Обабкова Е. С. · 370209489805</td><td class="n">не раскрывается</td><td>—</td><td class="n">—</td><td>—</td><td>Товарный знак ADCOST на ИП</td></tr>
+  <tr><td class="name">СберМаркетинг</td><td>отдельное юрлицо не найдено</td><td class="n">~14 млрд ₽ (2022, оценка СМИ)</td><td>—</td><td class="n">—</td><td>—</td><td>В контуре Сбера, закупки через Сбер-АСТ</td></tr>
+  <tr><td class="name">Kit Soler</td><td>юрлицо не найдено</td><td class="n">—</td><td>—</td><td class="n">—</td><td>—</td><td>Поиск по Rusprofile дал 0 результатов</td></tr>
+  <tr><td class="name">Старлинк</td><td>уверенно не найдено</td><td class="n">—</td><td>—</td><td class="n">—</td><td>—</td><td>25+ тёзок в реестре; нужна ручная проверка</td></tr>
+</table>
+</div>
+<p class="note">Как читать три денежных столбца (проверено вручную на страницах Rusprofile и карточке закупки, 11.08). Столбец «участвовал» — объём лотов, в которых юрлицо было участником тендера; «контракты на своё юрлицо» — фильтр Rusprofile «Исполнитель контракта = эта компания»; столбец заказчиков — объём тендеров заказчика с участием агентства, не полученные деньги. Главную нестыковку («участвовал в миллиардах — подписал на миллионы») объясняет разобранная рамка: закупка Банка ВТБ № 32109917021 от 22.01.2021 (223-ФЗ), «размещение рекламы в интернете с перформанс-показателями для vtb.ru», начальная цена 5,35 млрд ₽ — победителями признаны сразу трое (MGCom, IConText, Artics), с ними заключены рамочные договоры на 2,5 млрд, 2 млрд и 1,105 млрд ₽. Эти суммы — потолки выборки на годы, а не выплаты: фактические деньги идут заказ-нарядами и в открытом реестре отражаются частично (на юрлицах победителей «исполнено» 13–19 млн ₽). Реальные исполненные тендерные суммы видны там, где участие и контракты сходятся: Media Instinct (333 млн ₽), i-Media (162 млн ₽), Nectarin (261 млн ₽), Media108 (4,3 млн ₽).</p>
+<div class="callout"><strong>Что это значит для Click Out.</strong> Миллиардные лоты выигрывают не «кто-то неизвестный», а те же перформанс-агентства — и не поодиночке: ВТБ выбрал в одной рамке сразу трёх поставщиков (MGCom, IConText, Artics), между которыми делит заказ-наряды. Так корпорации снимают риск зависимости от одного подрядчика — и это открывает дверь агентствам нашего размера: в мультипоставщиковую рамку можно войти третьим-четвёртым номером с узкой специализацией, которой нет у остальных (у нас — click-out и медийка на маркетплейсах). Вторая дверь — прямые лоты на десятки–сотни миллионов, которые реально исполняются (Media Instinct — 333 млн ₽, Nectarin — 261 млн ₽, i-Media — 162 млн ₽): размер юрлица не барьер, у Brandformance выручка 36 млн ₽. Из прямых соперников по медийке на маркетплейсах в тендерах активны только Риалвеб, Media Instinct и Media108 — канал в нашей нише почти свободен.</div>
+
+<p class="note">Методика: по каждому агентству 1–2 запроса Tavily (поиск по открытым источникам: сайты агентств, Sostav, AdIndex, vc.ru, рейтинги). «Не найдено» означает отсутствие публичного следа, а не доказанное отсутствие услуги: у части агентств кейсы под NDA. Группа 5 — кандидаты на ручную проверку: короткие имена плохо ищутся, у части агентств след только в закрытых кабинетах. Сырьё сбора по каждому агентству — в папке <a href="https://github.com/OmeNikArch/analysis_click_out_competitor/tree/main/data">data</a>.</p>
+</div>
+
+</body>
+</html>
